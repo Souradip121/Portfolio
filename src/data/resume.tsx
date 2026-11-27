@@ -1,507 +1,382 @@
-import { Icons } from "@/components/icons";
-import { HomeIcon, NotebookIcon } from "lucide-react";
-import { title } from "process";
-
 export const DATA = {
   name: "Souradip Pal",
   initials: "SP",
   url: "https://souradip.me",
+  role: "Product Engineer",
   location: "Kolkata, West Bengal",
-  locationLink: "https://www.google.com/maps/place/india",
-
-  // Adding arrays for FlipWords content
-  interestAreas: [
-    "Artificial Intelligence",
-    "Machine Learning",
-    "Deep Learning",
-  ],
-  activities: ["write blogs", "host events", "host meetups"],
+  locationLink: "https://www.google.com/maps/place/Kolkata",
 
   description:
-    "Learning about Artificial Intelligence, loves to write blogs, build and explore stuffs",
+    "Souradip Pal is a Product Engineer from Kolkata, the founding engineer at reeldrop.io, and building ScrollCat.",
   summary:
-    "Started my tech journey in the year of 2022, participated in my first ever hackathon, attended lots of seminars along the way, jump back to today, I have participated over 5+ hackathons, won Smart India Hackathon and had done internship at ISRO. I have built a community [devdotcom.in](devdotcom.in), ran free DSA classes at 11pm, hosted podcasts, mentored learners and learned along the way!",
-  avatarUrl: "/me.png",
+    "I'm a Product Engineer from Kolkata. I like owning a product end to end: talking to the people who use it, shaping the flow, writing the backend and shipping it. Right now that's [reeldrop.io](https://reeldrop.io), where I'm the founding engineer. On the side I'm building ScrollCat, a Reels limiter with a hungry cat. Before this I was a Product Engineer at CannerAI and an AI research intern at ISRO's Space Applications Centre, and my team won Smart India Hackathon 2024 on an ISRO problem statement. I also started [devdotcom](https://devdotcom.in), a community of 600+ learners, where I ran free DSA classes at 11pm.",
+  avatarUrl: "/me-woodcut.png",
+  photoUrl: "/me.jpg",
+
+  // Live MRR comes from TrustMRR (src/lib/trustmrr.ts); this is the fallback.
+  reeldrop: {
+    url: "https://reeldrop.io",
+    trustmrr: "https://trustmrr.com/startup/reeldrop",
+    fallbackMrr: "$650+",
+    blurb:
+      "Instagram DM automation and an AI Reels scheduler. Automations attach to a post while you schedule it and go live the second it publishes.",
+  },
+
+  scrollcat: {
+    name: "ScrollCat",
+    url: "https://play.google.com/store/apps/details?id=com.scrollcat.app",
+    blurb:
+      "A Reels limiter with a hungry cat. Set a daily limit; when the bowl overflows, the feed goes to sleep. Feed the cat a short workout in front of the camera to earn ten more.",
+  },
+
   skills: [
+    "TypeScript",
+    "Next.js",
+    "React Native",
     "Python",
-    "Machine Learning",
-    "Deep Learning",
-    "Data Analysis",
-    "Flask",
-    "Fastapi",
-    "Azure",
+    "FastAPI",
+    "Supabase",
+    "PostgreSQL",
     "AWS",
+    "Azure",
+    "LLM agents",
   ],
-  certifications: [
-    {
-      name: "DataCamp Associate Data Scientist",
-      issuer: "DataCamp",
-      issueDate: "2024",
-      url: "https://www.datacamp.com/certificate/DSA0012033562292",
-      logo: "/datacamp.png", // Add this to your public folder
-    },
-    {
-      name: "AWS Certified AI Practitioner",
-      issuer: "Amazon Web Services",
-      issueDate: "2024",
-      url: "https://cp.certmetrics.com/amazon/en/public/verify/credential/7716c92952c04d75910e44fb76d8f3f1",
-      logo: "/aws.svg", // Add this to your public folder
-    },
-    {
-      name: "Github Foundations Certified",
-      issuer: "GitHub",
-      issueDate: "2024",
-      url: "https://www.credly.com/badges/d7ea0b13-eb0b-4022-9bfd-809d3badb9b8/linked_in_profile",
-      logo: "/github.png", // Add this to your public folder
-    },
-    {
-      name: "Career Essentials in Generative AI",
-      issuer: "Microsoft and LinkedIn",
-      issueDate: "2024",
-      url: "https://www.linkedin.com/learning/certificates/0049eee5b712fc49b88cc172e51afdea8e77e554f07f649569d32fb82012fdf3",
-      logo: "/microsoft.png", // Add this to your public folder
-    },
-    {
-      name: "Supervised Machine Learning: Regression and Classification",
-      issuer: "Coursera",
-      issueDate: "2023",
-      url: "https://www.coursera.org/account/accomplishments/verify/YYJH982PZFJX",
-      logo: "/coursera.png", // Add this to your public folder
-    },
-    {
-      name: "Intro to Machine Learning",
-      issuer: "Kaggle",
-      issueDate: "2023",
-      url: "https://www.kaggle.com/learn/certification/souradippal/intro-to-machine-learning",
-      logo: "/kaggle.png", // Add this to your public folder
-    },
-  ],
-  navbar: [],
+
   contact: {
     email: "souradip.pal.ai@gmail.com",
-    tel: "+91 9002562424",
     social: {
-      GitHub: {
-        name: "GitHub",
-        url: "https://github.com/Souradip121",
-        icon: Icons.github,
-
-        navbar: true,
-      },
+      GitHub: { name: "GitHub", url: "https://github.com/Souradip121" },
       LinkedIn: {
         name: "LinkedIn",
         url: "https://www.linkedin.com/in/souradip-pal-codes/",
-        icon: Icons.linkedin,
-
-        navbar: true,
       },
-      X: {
-        name: "X",
-        url: "https://x.com/souradip3000",
-        icon: Icons.x,
-
-        navbar: true,
-      },
-      Medium: {
-        name: "Medium",
-        url: "https://medium.com/@souradip1000",
-        icon: Icons.medium,
-        navbar: true,
-      },
-      Youtube: {
-        name: "Youtube",
-        url: "https://www.youtube.com/@devdotcomm",
-        icon: Icons.youtube,
-        navbar: true,
-      },
-      email: {
-        name: "Send Email",
-        url: "#",
-        icon: Icons.email,
-
-        navbar: false,
-      },
+      X: { name: "X", url: "https://x.com/souradip3000" },
+      Medium: { name: "Medium", url: "https://medium.com/@souradip1000" },
+      Youtube: { name: "YouTube", url: "https://www.youtube.com/@Souradip2004" },
     },
   },
 
   work: [
     {
-      company: "Linux Foundation Energy - Hyphae APIs",
-      href: "https://lfenergy.org/projects/hyphae/",
-      badges: ["Open Source"],
+      company: "reeldrop.io",
+      href: "https://reeldrop.io",
+      title: "Founding Engineer",
+      logoUrl: "/reeldrop.png",
       location: "Remote",
-      title: "LFX Mentee",
-      logoUrl: "/hyphae-logo-color.svg", // Make sure to add LF Energy logo to public folder
-      start: "Mar 2025",
-      end: "May 2025",
-      description:
-        "Contributing to open-source development of Hyphae APIs, an LF Energy project focused on standardizing building automation systems. Implementing API endpoints and data models for energy management systems with focus on interoperability and scalability. Collaborating with global team of developers to create solutions for sustainability-focused energy optimization in smart buildings.",
-    },
-    {
-      company: "SAC ISRO",
-      href: "https://www.sac.gov.in/",
-      badges: [],
-      location: "Ahmedabad, India",
-      title: "AI Research Intern (On-Site)",
-      logoUrl: "/isro.png", // Make sure to add ISRO logo to public folder
-      start: "Feb 2025",
-      end: "May 2025",
-      description:
-        "Working with satellite data processing and integration of Machine Learning models into the platform. Developed Flask APIs for model deployment and data processing pipeline for efficient handling of satellite imagery data. Contributed to the enhancement of data processing capabilities for satellite imagery analysis.",
-    },
-    {
-      company: "Voltesure",
-      href: "https://voltesure.com/",
-      badges: [],
-      location: "Remote",
-      title: "AI Engineer (Remote, Israel)",
-      logoUrl: "/voltesure_logo.jpeg",
-      start: "Aug 2025",
-      end: "Oct 2025",
-      description:
-        "Working on creating AI Agents & Using Supabase for backend services.",
-    },
-    {
-      company: "The CloudOps Community",
-      href: "https://thecloudopscommunity.org/",
-      badges: [],
-      location: "Remote",
-      title: "DevRel & AI Engineer (Remote, Canada)",
-      logoUrl: "/thecloudopscomm_logo.jpeg",
-      start: "July 2025",
+      start: "June 2026",
       end: "Present",
       description:
-        "Focusing on developer relations and AI initiatives within the community, creating AI Projects, and creating educational content.",
+        "Building ReelDrop from the ground up: Instagram DM automation, follow-gated replies, an AI Reels scheduler and carousel generator, and an MCP server so it works with Claude.",
     },
     {
       company: "CannerAI",
       href: "https://cannerai.com/",
-      badges: [],
-      location: "Remote",
-      title: "AI Engineer (Remote, Canada)",
+      title: "Product Engineer",
       logoUrl: "/cannerai.webp",
+      location: "Remote, Canada",
       start: "Nov 2025",
-      end: "Present",
+      end: "May 2026",
       description:
-        "Working on creating Production Ready Backend services for the platform.",
+        "Built production backend services and shipped product features for the platform.",
+    },
+    {
+      company: "Voltesure",
+      href: "https://voltesure.com/",
+      title: "AI Engineer",
+      logoUrl: "/voltesure_logo.jpeg",
+      location: "Remote, Israel",
+      start: "Aug 2025",
+      end: "Oct 2025",
+      description: "Built AI agents on a Supabase backend.",
+    },
+    {
+      company: "The CloudOps Community",
+      href: "https://thecloudopscommunity.org/",
+      title: "DevRel & AI Engineer",
+      logoUrl: "/thecloudopscomm_logo.jpeg",
+      location: "Remote, Canada",
+      start: "July 2025",
+      end: "Oct 2025",
+      description:
+        "Developer relations and AI projects for the community, plus educational content.",
+    },
+    {
+      company: "SAC, ISRO",
+      href: "https://www.sac.gov.in/",
+      title: "AI Research Intern",
+      logoUrl: "/isro.png",
+      location: "Ahmedabad, on-site",
+      start: "Feb 2025",
+      end: "May 2025",
+      description:
+        "Satellite data processing and ML model integration. Built Flask APIs for model deployment and a pipeline for satellite imagery.",
     },
   ],
-  volunteering: [
+
+  wins: [
+    { title: "Smart India Hackathon 2024", detail: "Winner, ISRO problem statement" },
+    { title: "Hack4Bengal 4.0", detail: "MLH Best Use of Gemini API" },
+    { title: "Global AI Hackathon", detail: "Winner, by ML Kolkata" },
+    { title: "Status Code 0", detail: "Streamlit Track Prize" },
+  ],
+
+  judged: [
+    "Diversion 2k26",
+    "Hackolution 2k26",
+    "MLH Bot to Agent Hackdays 2k26",
+    "DoubleSlash 2k26",
+  ],
+  mentored: [
+    "Hexafalls 2k25",
+    "Hackspire 2k25",
+    "Binary 2k26",
+    "Hacktonix 2k26",
+    "Hacktropica 2k26",
+    "DoubleSlash 2k26",
+  ],
+
+  // Event photos (LinkedIn + originals). span: feature 2x2, wide 2x1, tall 1x2.
+  // Order matters: it packs into a gap-free 4-column grid.
+  gallery: [
     {
-      company: "DevDotCom",
+      src: "/gallery/sih-2024.webp",
+      kicker: "Winner",
+      title: "Smart India Hackathon 2024",
+      place: "Grand Finale · ISRO problem statement · Dec 2024",
+      alt: "Team DevDotCom holding the Smart India Hackathon 2024 winner's cheque and trophy",
+      span: "feature",
+      pos: "50% 42%",
+    },
+    {
+      src: "/gallery/hack4bengal-4.webp",
+      kicker: "Winner",
+      title: "Hack4Bengal 4.0",
+      place: "MLH Best Use of Gemini API · Jun 2025",
+      alt: "Souradip and teammates on stage receiving the MLH Best Use of Google Gemini prize at Hack4Bengal 4.0",
+      span: "wide",
+      pos: "50% 45%",
+    },
+    {
+      src: "/gallery/genai-win.webp",
+      kicker: "Winner",
+      title: "Global GenAI Hackathon",
+      place: "ML Kolkata · Dec 2025",
+      alt: "Souradip with his team holding the winners' certificate at the Global GenAI Hackathon",
+      span: "wide",
+      pos: "50% 85%",
+    },
+    {
+      src: "/gallery/mlh-bot-to-agent.webp",
+      kicker: "Judge",
+      title: "MLH Hack Days: Bot to Agent",
+      place: "IEM Kolkata · 2026",
+      alt: "Souradip with two MLH Bot to Agent organisers in event T-shirts",
+      span: "wide",
+      pos: "50% 40%",
+    },
+    {
+      src: "/gallery/diversion-2k26.webp",
+      kicker: "Judge",
+      title: "Diversion 2k26",
+      place: "Where my first hackathon was",
+      alt: "A large group selfie of participants and mentors at Diversion 2k26",
+      span: "wide",
+      pos: "50% 35%",
+    },
+    {
+      src: "/gallery/hacktonix.webp",
+      kicker: "Mentor",
+      title: "Hacktonix 2k26",
+      place: "Felicitated on stage",
+      alt: "Souradip being felicitated with a scarf at Hacktonix",
+      span: "tall",
+      pos: "50% 30%",
+    },
+    {
+      src: "/gallery/jadavpur-mentor.webp",
+      kicker: "Mentor & Judge",
+      title: "DoubleSlash 4.0",
+      place: "Jadavpur University · Mar 2026",
+      alt: "Souradip holding a trophy with an organiser in front of the DoubleSlash 4.0 finals banner",
+      span: "wide",
+      pos: "50% 62%",
+    },
+    {
+      src: "/gallery/hackspire.webp",
+      kicker: "Mentor",
+      title: "HackSpire 2k25",
+      place: "IEM · Nov 2025",
+      alt: "Souradip receiving a memento on stage at HackSpire",
+      span: "tall",
+      pos: "60% 40%",
+    },
+    {
+      src: "/gallery/hexafalls.webp",
+      kicker: "Mentor",
+      title: "HexaFalls 2k25",
+      place: "JIS · my first time mentoring",
+      alt: "Souradip sitting with a team of participants at HexaFalls",
+      span: "wide",
+      pos: "50% 40%",
+    },
+    {
+      src: "/gallery/binary.webp",
+      kicker: "Mentor",
+      title: "Binary 2k26",
+      place: "Under the Binary banner",
+      alt: "Souradip talking with participants under the Binary hackathon banner",
+      span: "tall",
+      pos: "50% 50%",
+    },
+    {
+      src: "/gallery/cloudxai.webp",
+      kicker: "Demo",
+      title: "CLOUDxAI Conference",
+      place: "Demoing to the room",
+      alt: "Souradip demoing at a table at the CLOUDxAI conference",
+      span: "tall",
+      pos: "50% 40%",
+    },
+  ],
+
+  community: [
+    {
+      name: "devdotcom",
       href: "https://devdotcom.in",
-      badges: [],
-      location: "Remote",
-      title: "Community Founder",
-      logoUrl: "/devdotcom.png",
-      start: "May 2023",
-      end: "Present",
-      description:
-        "Founded and managing a tech community of 600+ members. Running free DSA classes, hosting podcasts, and mentoring learners in their tech journey.",
+      role: "Founder",
+      period: "2023 – now",
+      description: "A tech community of 600+ members. Free DSA classes, podcasts and mentoring.",
     },
     {
-      company: "HackQuest",
-      badges: [],
-      href: "https://hackquest.io",
-      location: "Remote",
-      title: "Advocate & AI Mentor",
-      logoUrl: "/hack_quest1708933084951.png",
-      start: "Jan 2025",
-      end: "March 2025",
-      description:
-        "Mentoring students in technical workshops related to Decentralised AI, and helping them build innovative projects.",
-    },
-    {
-      company: "Microsoft Learn",
-      badges: [],
+      name: "Microsoft Learn Student Ambassadors",
       href: "https://studentambassadors.microsoft.com",
-      location: "Remote",
-      title: "Beta Student Ambassador",
-      logoUrl: "/mlsa.png",
-      start: "Jan 2024",
-      end: "Present",
-      description:
-        "Conducting workshops on Microsoft Azure, helping students learn cloud computing, and organizing technical events.",
+      role: "Beta Student Ambassador",
+      period: "2024 – now",
+      description: "Workshops on Azure and cloud, and technical events for students.",
     },
     {
-      company: "HexaFalls",
-      badges: [],
-      href: "https://hexafalls.tech",
-      location: "Remote",
-      title: "Hackathon Mentor",
-      logoUrl: "/hexafalls-DVbWU-kb.png",
-      start: "Jun 28",
-      end: "29 2025",
-      description:
-        "Mentoring participants in hackathons, providing guidance on project development, and sharing best practices for building successful applications.",
+      name: "HackQuest",
+      href: "https://hackquest.io",
+      role: "Advocate & AI Mentor",
+      period: "Jan – Mar 2025",
+      description: "Workshops on decentralised AI and mentoring student builders.",
     },
   ],
+
   education: [
     {
       school: "JIS College of Engineering",
       href: "https://jiscollege.ac.in/",
-      degree: "B.Tech in Computer Science and Engineering",
-      logoUrl: "/jis.png", // Make sure to add the JIS logo to public folder
+      degree: "B.Tech, Computer Science and Engineering",
       start: "2022",
-      end: "Present",
+      end: "2026",
     },
   ],
+
   projects: [
     {
-      title: "Vistaar - ISRO Satellite Data Platform",
+      title: "Vistaar",
+      kicker: "SIH 2024 winner · ISRO",
       href: "https://www.youtube.com/watch?v=Pb2luuu58G4",
-      dates: "November - December 2024",
-      active: true,
+      dates: "Nov – Dec 2024",
       description:
-        'Built a cloud-based, end-to-end solution for manipulating INSAT satellite data, tailored for meteorologists and scientists at ISRO. Contributed to the data processing pipeline by projecting Level 1 INSAT-3DR data and converting it into cloud-optimized GeoTIFF formats. Implemented download functionality and API playground to stream data directly into notebooks. Won Smart India Hackathon 2024 for Problem Statement SIH1738: "Innovative applications of cloud-optimized GeoTIFFs for INSAT satellite data." Received guidance directly from ISRO scientists and had the opportunity to meet Nilesh M. Desai, Director of SAC ISRO.',
-      technologies: [
-        "Python",
-        "GeoTIFF",
-        "Cloud-Optimized Formats",
-        "Data Processing",
-        "Geospatial Analysis",
-        "Satellite Imagery",
-        "API Development",
-        "Web Development",
-      ],
-      links: [
-        {
-          type: "Demo",
-          href: "https://www.youtube.com/watch?v=Pb2luuu58G4",
-          icon: <Icons.youtube className="size-3" />,
-        },
-      ],
+        "A cloud platform for meteorologists and ISRO scientists to work with INSAT-3DR satellite data: Level 1 data projected into cloud-optimised GeoTIFFs, downloads, and an API playground that streams data straight into notebooks.",
+      technologies: ["Python", "GeoTIFF", "Geospatial", "APIs"],
+      links: [{ type: "Demo", href: "https://www.youtube.com/watch?v=Pb2luuu58G4" }],
       image: "/vistaar.png",
-      video: "",
     },
     {
-      title: "Rice Classification with PyTorch",
-      href: "https://pub.towardsai.net/classifying-rice-with-pytorch-a-step-by-step-guide-df59f5e37d71?sk=dae962ac5d5a59048b2cfb48db3ffc40",
-      dates: "November 2024",
-      active: true,
-      description:
-        "Built a Convolutional Neural Network (CNN) using PyTorch to classify different rice varieties based on images. The model was trained on a dataset of rice images split into training, validation, and test sets. Implemented data preprocessing, model training, and evaluation workflows with visualization of training metrics. Published a detailed tutorial on Towards AI explaining the step-by-step process of building and training the model.",
-      technologies: [
-        "Python",
-        "PyTorch",
-        "CNN",
-        "Deep Learning",
-        "Image Classification",
-        "Data Visualization",
-        "Pandas",
-        "NumPy",
-        "Matplotlib",
-      ],
-      links: [
-        {
-          type: "Article",
-          href: "https://pub.towardsai.net/classifying-rice-with-pytorch-a-step-by-step-guide-df59f5e37d71?sk=dae962ac5d5a59048b2cfb48db3ffc40",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Source",
-          href: "https://github.com/Souradip121/Rice-classifier-CNN",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "/rice.png",
-      video: "",
-    },
-    {
-      title: "yourmind.space - AI-Powered Journaling Assistant",
+      title: "yourmind.space",
+      kicker: "Diversion 2k25",
       href: "https://www.youtube.com/watch?v=LpaTHg5re_s",
       dates: "2025",
-      active: true,
       description:
-        "Developed an AI-powered personal journaling assistant using the Conversational Realtime GPT API to address the challenges of traditional journaling. The platform facilitates voice-based journaling, analyzes emotions, tracks habits, and generates data-driven insights on personal well-being. Created an intuitive interface for users to maintain consistency in documenting their thoughts while providing quantifiable insights into mood and behavioral patterns over time.",
-      technologies: [
-        "Typescript",
-        "GPT API",
-        "Voice Recognition",
-        "Sentiment Analysis",
-        "Data Visualization",
-        "User Experience Design",
-      ],
+        "A voice-first AI journal built on the GPT Realtime API. You talk, it keeps the entry, tracks habits and charts your mood over time.",
+      technologies: ["TypeScript", "GPT Realtime", "Voice"],
       links: [
-        {
-          type: "Demo",
-          href: "https://www.youtube.com/watch?v=LpaTHg5re_s",
-          icon: <Icons.youtube className="size-3" />,
-        },
-        {
-          type: "Source",
-          href: "https://github.com/yourmindspace/diversion_proto",
-          icon: <Icons.github className="size-3" />,
-        },
+        { type: "Demo", href: "https://www.youtube.com/watch?v=LpaTHg5re_s" },
+        { type: "Source", href: "https://github.com/yourmindspace/diversion_proto" },
       ],
       image: "/image.png",
-      video: "",
     },
     {
-      title: "Chicken Disease Classification with MLOps",
-      href: "https://github.com/Souradip121/Chicken-Disease-Classification",
+      title: "QR Kids AI",
+      kicker: "Published in IJISAE",
+      href: "https://www.youtube.com/watch?v=Gn3cnCRQqzs",
       dates: "2023",
-      active: true,
       description:
-        "This project addresses a real-world challenge by implementing a binary classification model to determine whether a chicken is healthy or suffering from Coccidiosis based on fecal images. Developed a deep learning model using VGG16 CNN with transfer learning. Implemented Data Version Control (DVC) for managing datasets, models, and experiment tracking. Deployed the application on Azure Container Registry and hosted it via containerized infrastructure.",
-      technologies: [
-        "Python",
-        "Deep Learning",
-        "TensorFlow",
-        "Azure",
-        "DVC",
-        "MLOps",
-        "Docker",
-        "GitHub Actions",
-      ],
+        "Artistic, scannable QR codes that carry a child's contact details, for bags and clothes, so a lost child can be reunited with their family. Won the Streamlit track at Status Code 0.",
+      technologies: ["Python", "Streamlit", "Generative AI", "Azure"],
       links: [
-        {
-          type: "Source",
-          href: "https://github.com/Souradip121/Chicken-Disease-Classification",
-          icon: <Icons.github className="size-3" />,
-        },
+        { type: "Demo", href: "https://www.youtube.com/watch?v=Gn3cnCRQqzs" },
+        { type: "Paper", href: "https://ijisae.org/index.php/IJISAE/article/view/6759" },
       ],
-      image: "/projectchicken.png",
-      video: "",
+      image: "/qrai.png",
     },
     {
-      title: "AI Chess Girl with Ollama & Phi 3",
+      title: "AI Chess Girl",
+      kicker: "Local LLM",
       href: "https://medium.com/@souradip1000/building-an-ai-chess-girl-with-ollama-phi-3-slm-model-no-api-key-no-gpu-required-4f22d5f4d35e",
-      dates: "October 2024",
-      active: true,
+      dates: "Oct 2024",
       description:
-        "Developed a local AI chatbot with a custom personality - a chess-loving little girl named Emily. Built using Ollama's Phi 3 model that runs locally without requiring an API key or GPU. Implemented speech-to-text and text-to-speech capabilities for natural conversation flow. Created a comprehensive tutorial explaining how to set up Ollama, customize AI personalities, and build voice-interactive chatbots with Python.",
-      technologies: [
-        "Python",
-        "Ollama",
-        "Phi-3 Model",
-        "Speech Recognition",
-        "Text-to-Speech",
-        "AI Chatbot",
-        "Local LLM",
-      ],
+        "A voice chatbot with a personality, running Phi-3 locally through Ollama: no API key, no GPU.",
+      technologies: ["Python", "Ollama", "Speech"],
       links: [
         {
           type: "Article",
           href: "https://medium.com/@souradip1000/building-an-ai-chess-girl-with-ollama-phi-3-slm-model-no-api-key-no-gpu-required-4f22d5f4d35e",
-          icon: <Icons.medium className="size-3" />,
         },
-        {
-          type: "Source",
-          href: "https://github.com/Souradip121/AI-Chess-Girl",
-          icon: <Icons.github className="size-3" />,
-        },
+        { type: "Source", href: "https://github.com/Souradip121/AI-Chess-Girl" },
       ],
       image: "/ollama.png",
-      video: "",
     },
     {
-      title: "QR Kids AI - Child Safety QR Code Generator",
-      href: "https://www.youtube.com/watch?v=Gn3cnCRQqzs",
-      dates: "2023",
-      active: true,
+      title: "Rice Classifier",
+      kicker: "Towards AI",
+      href: "https://pub.towardsai.net/classifying-rice-with-pytorch-a-step-by-step-guide-df59f5e37d71?sk=dae962ac5d5a59048b2cfb48db3ffc40",
+      dates: "Nov 2024",
       description:
-        "Created a web application that helps parents generate artistic QR codes containing their child's information that can be attached to their bags or clothing. When scanned, these QR codes provide the child's contact details to help reunite lost children with their families. Used generative AI to create visually appealing QR codes that blend into designs while remaining scannable. Implemented with Streamlit for the frontend UI and Azure Blob Storage for hosting generated PDF files containing child information. The project was published in the International Journal of Intelligent Systems and Applications in Engineering.",
-      technologies: [
-        "Python",
-        "Streamlit",
-        "Azure Blob Storage",
-        "QR Code Monster V2 Model",
-        "Generative AI",
-        "PDF Generation",
-        "Cloud Storage",
-      ],
+        "A PyTorch CNN that tells rice varieties apart, written up as a step-by-step tutorial.",
+      technologies: ["PyTorch", "CNN"],
       links: [
         {
-          type: "Demo",
-          href: "https://www.youtube.com/watch?v=Gn3cnCRQqzs",
-          icon: <Icons.youtube className="size-3" />,
+          type: "Article",
+          href: "https://pub.towardsai.net/classifying-rice-with-pytorch-a-step-by-step-guide-df59f5e37d71?sk=dae962ac5d5a59048b2cfb48db3ffc40",
         },
-        {
-          type: "Paper",
-          href: "https://ijisae.org/index.php/IJISAE/article/view/6759",
-          icon: <Icons.globe className="size-3" />,
-        },
+        { type: "Source", href: "https://github.com/Souradip121/Rice-classifier-CNN" },
       ],
-      image: "/qrai.png",
-      video: "",
+      image: "/rice.png",
+    },
+    {
+      title: "Chicken Disease MLOps",
+      kicker: "MLOps",
+      href: "https://github.com/Souradip121/Chicken-Disease-Classification",
+      dates: "2023",
+      description:
+        "VGG16 transfer learning to spot coccidiosis, with DVC for data and experiments and a containerised deploy on Azure.",
+      technologies: ["TensorFlow", "DVC", "Docker", "Azure"],
+      links: [
+        { type: "Source", href: "https://github.com/Souradip121/Chicken-Disease-Classification" },
+      ],
+      image: "/projectchicken.png",
     },
   ],
-  hackathons: [
+
+  certifications: [
     {
-      title: "Hack4Bengal 4.0",
-      dates: "June 2025",
-      location: "In-person (Winner)",
-      image: "/h4b.jpeg",
-      description:
-        "Developed a Weather AI Agent for meteorologists to efficiently analyze weather patterns with graphical representations. Won the Gemini AI track.",
-      links: [],
+      name: "AWS Certified AI Practitioner",
+      issuer: "AWS",
+      url: "https://cp.certmetrics.com/amazon/en/public/verify/credential/7716c92952c04d75910e44fb76d8f3f1",
     },
     {
-      title: "Diversion 2k25",
-      dates: "February 2025",
-      location: "In-person",
-      description:
-        "Developed yourmind.space - an AI journal where users can track their daily life by conversing with an AI agent, maintain journal entries, search queries, and visualize emotional mood through graphs.",
-      image: "/diversion2k25.avif",
-      links: [],
+      name: "Associate Data Scientist",
+      issuer: "DataCamp",
+      url: "https://www.datacamp.com/certificate/DSA0012033562292",
     },
     {
-      title: "Smart India Hackathon 2k24",
-      dates: "January 2024",
-      location: "In-person (Winner)",
-      description:
-        "Developed Vistaar - an interface where scientists can manipulate and visualize INSAT satellite imagery data. Secured third place in the competition.",
-      image: "/smartindiahackathon.webp",
-      win: "3rd Place",
-      links: [],
-    },
-    {
-      title: "Hack4Bengal 3.0",
-      dates: "June 2024",
-      location: "In-person (Winner)",
-      description:
-        "Developed Dashabhuja that uses AI to help women find employment opportunities. Won the DevPod Track. Also was selected for Round 2.",
-      image: "/h4b.jpeg",
-      links: [],
-    },
-    {
-      title: "Diversion 2k24",
-      dates: "February 2024",
-      location: "In-person",
-      description:
-        "Created Urocare AI - a RAG-based chatbot enabling users to query about sensitive urology-related topics confidentially.",
-      image: "/diversion2k24.webp", // Using the same logo since it's the same hackathon series
-      links: [],
-    },
-    {
-      title: "Status Code 0",
-      dates: "2023",
-      location: "In-person",
-      description:
-        "Developed QR Kids AI - a Streamlit webapp that generates artistic QR codes containing children's information that can be attached to their bags. Won the Streamlit track for innovative use of the platform.",
-      image: "status code 0.webp",
-      win: "Streamlit Track Winner",
-      links: [],
-    },
-    {
-      title: "DIVERSION 2k23",
-      dates: "February 2023",
-      location: "In-person",
-      description:
-        "Built a Python Voice Assistant - a simple yet functional voice-controlled assistant for basic tasks.",
-      image: "/diversion2k23.webp",
-      links: [],
-    },
-    {
-      title: "KGEC HACKFEST",
-      dates: "2023",
-      location: "Remote (Winner)",
-      description:
-        "Developed an OCR-based optical character recognition system. Secured third place in the competition.",
-      image: "/kgechackfest.jpg",
-      win: "3rd Place",
-      links: [],
+      name: "GitHub Foundations",
+      issuer: "GitHub",
+      url: "https://www.credly.com/badges/d7ea0b13-eb0b-4022-9bfd-809d3badb9b8/linked_in_profile",
     },
   ],
 } as const;

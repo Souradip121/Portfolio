@@ -134,3 +134,7 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# Local design work (mockups, source art, original photos)
+design-mockups/
+gallery-raw/

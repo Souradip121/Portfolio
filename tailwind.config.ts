@@ -20,9 +20,17 @@ const config = {
     },
     extend: {
       fontFamily: {
-        sans: ["var(--font-sans)", ...fontFamily.sans],
+        sans: ["var(--font-body)", ...fontFamily.serif],
+        body: ["var(--font-body)", ...fontFamily.serif],
+        mast: ["var(--font-mast)", ...fontFamily.serif],
+        type: ["var(--font-type)", ...fontFamily.mono],
+        bangla: ["var(--font-bangla)", ...fontFamily.serif],
       },
       colors: {
+        paper: "hsl(var(--paper))",
+        ink: "hsl(var(--ink))",
+        taxi: "hsl(var(--taxi))",
+        sindoor: "hsl(var(--sindoor))",
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
