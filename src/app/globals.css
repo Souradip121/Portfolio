@@ -108,6 +108,21 @@
     color: hsl(var(--sindoor));
   }
 
+  @keyframes pet-squash {
+    0% {
+      transform: scale(1, 1);
+    }
+    30% {
+      transform: scale(1.04, 0.92);
+    }
+    65% {
+      transform: scale(0.98, 1.04);
+    }
+    100% {
+      transform: scale(1, 1);
+    }
+  }
+
   .ticker {
     animation: ticker 60s linear infinite;
   }

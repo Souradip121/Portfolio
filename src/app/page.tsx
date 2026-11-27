@@ -1,3 +1,4 @@
+import { PetCat } from "@/components/press/pet-cat";
 import { DATA } from "@/data/resume";
 import { getReeldropMrr } from "@/lib/trustmrr";
 import { cn } from "@/lib/utils";
@@ -210,15 +211,7 @@ export default async function Page() {
           <p className="label mt-2 normal-case tracking-normal">
             A Reels limiter with a hungry cat.
           </p>
-          <div className="relative mx-auto my-4 aspect-square w-full max-w-[260px]">
-            <Image
-              src="/press/scrollcat.webp"
-              alt="Woodcut of the ScrollCat orange tabby sitting on a stack of books"
-              fill
-              sizes="260px"
-              className="ink-art object-contain"
-            />
-          </div>
+          <PetCat />
           <p className="text-[15px] leading-snug">{DATA.scrollcat.blurb}</p>
           <Link
             href={DATA.scrollcat.url}
